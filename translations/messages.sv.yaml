@@ -58,3 +58,7 @@ versionOldX: Det verkar som att du inte har den senaste versionen av {0}. Några
 versionUpToDateX: Din {0} är uppdaterad.
 versionXIncY: Din installerade version av {0} är inte kombatibel med din version av {1}.
 wildEdits: Denna insticksmodul innehåller [vilda förändringar](https://tes5edit.github.io/docs/7-mod-cleaning-and-error-checking.html#WildEdits) och kan kräva ytterligare manuell rensning för att inte störa andra moddar. {0}
+flagESM: Insticksmodulen är ingen ESM men verkar innehålla navigeringsnät. Det kan orsaka problem med hur icke-spelarkaraktärer hittar vägen. Markera insticksmodulen som **ESM** för att undvika problemen. Du kan också behöva markera alla referenser som anropas av skript i modulen som **beständiga**.
+supersede: Du verkar använda **{0}**, men den har ersatts. Vi rekommenderar att du använder **{1}** i stället.
+versionPrecedence: Ta bort {0} från {1}. Versionen från {2} måste ha företräde.
+versionXofYorGreaterRequired: Kräver version **{0}** eller senare av **{1}**.
