@@ -1,5 +1,8 @@
-#!/usr/bin/env python
-# -*- coding: utf-8 -*-
+#!/usr/bin/env python3
+# /// script
+# requires-python = ">=3"
+# dependencies = ["pyyaml==6.0.1"]
+# ///
 
 # Read localised message content strings from translations/messages.<lang>.yaml
 # files and use them to replace the corresponding strings in prelude.yaml.
