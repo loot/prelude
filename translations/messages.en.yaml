@@ -12,6 +12,7 @@ deleteOrDeactivateX: Delete or deactivate. {0}
 deletePlugin: When using **{0}**, it's recommended that you deactivate or delete this ESP file but keep the resources (e.g. meshes, textures) installed with this mod.
 deprecated: This file is deprecated and should no longer be used.
 disableAfterGeneratingXwithY: This plugin may be disabled after generating **{0}** with **{1}**.
+doNotCleanOBME: Do not clean. TES4Edit does not support OBME and may remove records containing OBME data when cleaning.
 essentialFiles: Another mod seems to be overwriting one of this mod's essential files. Please ensure you're using this mod's version of {0} or a compatible version if available.
 filenameExtension: '{0} does not support the usage of **{1}** plugins ingame, but your load order contains such plugins. In order to avoid irreversible damage to your game, it is recommended to not use **{1}** plugins.'
 flagESM: This plugin isn't an ESM, but it appears to contain navmeshes. This can lead to problems with NPC pathfinding. It is recommended to flag this plugin as **ESM** to avoid these problems. It might also be necessary to ensure that all references called by scripts in this plugin are flagged as **persistent**.
