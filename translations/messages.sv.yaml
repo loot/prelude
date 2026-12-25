@@ -14,6 +14,7 @@ deprecated: Den här filen är markerad för att inte längre användas.
 disableAfterGeneratingXwithY: Denna insticksmodul kan inaktiveras efter att ha genererat **{0}** med **{1}**.
 essentialFiles: En annan mod verkar skriva över en av denna mods viktiga filer. Se till att du använder denna mods version av {0} eller en kompatibel version om den är tillgänglig.
 filenameExtension: '{0} stöder inte användningen av **{1}**-insticksmoduler i spelet, men din laddningsordning innehåller sådana insticksmoduler. För att undvika oåterkalleliga skador på ditt spel rekommenderas det att inte använda **{1}**-insticksmoduler.'
+flagESM: Insticksmodulen är ingen ESM men verkar innehålla navigeringsnät. Det kan orsaka problem med hur icke-spelarkaraktärer hittar vägen. Markera insticksmodulen som **ESM** för att undvika problemen. Du kan också behöva markera alla referenser som anropas av skript i modulen som **beständiga**.
 includesX: '{0} är inluderat med denna mod.'
 incompatible: '{0} är inkompatibel med {1}, men bägge finns installerade.'
 languageX: 'Språk: {0}'
@@ -47,6 +48,7 @@ runAnimFramework: Det verkar som att använder **{0}** installerat. Kom ihåg at
 runxLODGen: Om du lägger till, tar bort eller uppdaterar insticksmoduler som ändrar WRLD/CELL-poster, kom ihåg att uppdatera denna modul med **xLODGen**.
 scriptExtenderMissing: 'Du har installerat en {0}-insticksmodul, men {0} kunde inte hittas! Läs mer på {0}:s nedladdningssisda: {1}.'
 scriptExtenderRequiredScripts: Det verkar som att du har installerat **{0}**, men de script som det kräver verkar saknas. Var god att se till att du har installerat de script som bifogas med installationsarkivet **{1}** på ett korrekt sätt.
+supersede: Du verkar använda **{0}**, men den har ersatts. Vi rekommenderar att du använder **{1}** i stället.
 unsupportedChangeVerified: Denna insticksmodul har ändrats från **{0}** till **{1}**.
 useBashTweakInstead: En Bashed Patch Tweak kan användas istället för denna insticksmodul. {0}
 useINITweakInstead: En INI Tweak kan användas istället för denna insticksmodul. {0}
@@ -55,10 +57,8 @@ useOnlyOneX: Använd endast en {0}.
 useVersion: Använd version {0}.
 useVersionNon: Använd en icke-{0} version.
 versionOldX: Det verkar som att du inte har den senaste versionen av {0}. Några mods kan kräva funktionalitet tillagd i den senaste versionen av {0} för att fungera.
+versionPrecedence: Ta bort {0} från {1}. Versionen från {2} måste ha företräde.
 versionUpToDateX: Din {0} är uppdaterad.
 versionXIncY: Din installerade version av {0} är inte kombatibel med din version av {1}.
-wildEdits: Denna insticksmodul innehåller [vilda förändringar](https://tes5edit.github.io/docs/7-mod-cleaning-and-error-checking.html#WildEdits) och kan kräva ytterligare manuell rensning för att inte störa andra moddar. {0}
-flagESM: Insticksmodulen är ingen ESM men verkar innehålla navigeringsnät. Det kan orsaka problem med hur icke-spelarkaraktärer hittar vägen. Markera insticksmodulen som **ESM** för att undvika problemen. Du kan också behöva markera alla referenser som anropas av skript i modulen som **beständiga**.
-supersede: Du verkar använda **{0}**, men den har ersatts. Vi rekommenderar att du använder **{1}** i stället.
-versionPrecedence: Ta bort {0} från {1}. Versionen från {2} måste ha företräde.
 versionXofYorGreaterRequired: Kräver version **{0}** eller senare av **{1}**.
+wildEdits: Denna insticksmodul innehåller [vilda förändringar](https://tes5edit.github.io/docs/7-mod-cleaning-and-error-checking.html#WildEdits) och kan kräva ytterligare manuell rensning för att inte störa andra moddar. {0}
