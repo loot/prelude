@@ -592,6 +592,8 @@ common:
         text: 'Este plugin não é um ESM, mas parece conter navmeshes. Isso pode levar a problemas com o Pathfinding NPC. Recomenda-se a marcar este plugin como **ESM** para evitar esses problemas. Também pode ser necessário garantir que todas as referências chamadas por scripts neste plugin são sinalizadas como **persistent***.'
       - lang: ru
         text: 'Этот плагин не является ESM, но, похоже, содержит навмеши. Это может привести к проблемам с поиском пути у НИП. Рекомендуется пометить этот плагин как **ESM**, чтобы избежать этих проблем. Также может потребоваться убедиться, что все ссылки, вызываемые скриптами в этом плагине, помечены как **постоянные**.'
+      - lang: sv
+        text: 'Insticksmodulen är ingen ESM men verkar innehålla navigeringsnät. Det kan orsaka problem med hur icke-spelarkaraktärer hittar vägen. Markera insticksmodulen som **ESM** för att undvika problemen. Du kan också behöva markera alla referenser som anropas av skript i modulen som **beständiga**.'
       - lang: ta
         text: 'இந்தச் சொருகி ஒரு இஎச்எம் அல்ல, ஆனால் அதில் நவ்மேச்கள் இருப்பதாகத் தெரிகிறது. இது NPC பாத்ஃபைண்டிங் சிக்கல்களுக்கு வழிவகுக்கும். இந்தச் சிக்கல்களைத் தவிர்க்க இந்தச் சொருகி **ESM** எனக் கொடியிட பரிந்துரைக்கப்படுகிறது. இந்தச் சொருகி ச்கிரிப்ட்களால் அழைக்கப்படும் அனைத்து குறிப்புகளும் **தொடர்ச்சியான** எனக் கொடியிடப்படுவதை உறுதிசெய்வதும் அவசியமாக இருக்கலாம்.'
       - lang: tr_TR
@@ -1993,6 +1995,8 @@ common:
         text: 'Apague {0} de {1}. A versão de {2} deve ter precedência.'
       - lang: ru
         text: 'Удалите {0} из {1}. Версия {2} должна иметь приоритет.'
+      - lang: sv
+        text: 'Ta bort {0} från {1}. Versionen från {2} måste ha företräde.'
       - lang: ta
         text: '{1} இலிருந்து {0} ஐ நீக்கு. {2} இன் பதிப்பு முன்னுரிமை பெற வேண்டும்.'
       - lang: tr_TR
@@ -2117,6 +2121,8 @@ common:
         text: 'Necessita a versão **{0}** ou maior de **{1}**.'
       - lang: ru
         text: 'Нужна версия **{0}** или выше **{1}**.'
+      - lang: sv
+        text: 'Kräver version **{0}** eller senare av **{1}**.'
       - lang: ta
         text: 'பதிப்பு **{0}** அல்லது அதற்கு மேற்பட்ட **{1}** தேவை.'
       - lang: tr_TR
@@ -2596,6 +2602,8 @@ common:
         text: 'Parece que usa **{0}**, mas esse foi substituído. É recomendável que use **{1}** em ao invés.'
       - lang: ru
         text: 'Похоже, вы используете **{0}**, но он был заменён. Рекомендуется использовать вместо него **{1}**.'
+      - lang: sv
+        text: 'Du verkar använda **{0}**, men den har ersatts. Vi rekommenderar att du använder **{1}** i stället.'
       - lang: ta
         text: 'நீங்கள் **{0}** ஐப் பயன்படுத்துவதாகத் தெரிகிறது, ஆனால் அது முறியடிக்கப்பட்டுள்ளது. அதற்குப் பதிலாக **{1}** ஐப் பயன்படுத்தப் பரிந்துரைக்கப்படுகிறது.'
       - lang: tr_TR
