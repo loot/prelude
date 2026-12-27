@@ -62,3 +62,4 @@ versionUpToDateX: Din {0} är uppdaterad.
 versionXIncY: Din installerade version av {0} är inte kombatibel med din version av {1}.
 versionXofYorGreaterRequired: Kräver version **{0}** eller senare av **{1}**.
 wildEdits: Denna insticksmodul innehåller [vilda förändringar](https://tes5edit.github.io/docs/7-mod-cleaning-and-error-checking.html#WildEdits) och kan kräva ytterligare manuell rensning för att inte störa andra moddar. {0}
+doNotCleanOBME: Rengör inte. TES4Edit har inte stöd för OBME och kan komma att ta bort poster som innehåller OBME-data vid rengöring.
