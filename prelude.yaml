@@ -133,7 +133,7 @@ common:
       - lang: en
         text: 'This plugin has compatibility issues with {0}. For more information, read this mod''s compatibility notes.'
       - lang: bg
-        text: 'Тази приставка не е съвместима с {0}. За повече информация, прочетете бележките за съвместимост.'
+        text: 'Тази приставка не е съвместима с {0}. За повече информация прочетете бележките за съвместимост.'
       - lang: da
         text: 'Dette plugin har kompatibilitetsproblemer med {0}. For mere information, læs dette mod''s kompatibilitetsnoter.'
       - lang: de
@@ -335,7 +335,7 @@ common:
       - lang: en
         text: 'Deactivate and/or uninstall this mod after character creation.'
       - lang: bg
-        text: 'Деактивирайте или премахнете тази модификация след създаването на героя.'
+        text: 'Изключете или премахнете тази модификация след създаването на героя.'
       - lang: de
         text: 'Deaktivieren und/oder deinstallieren Sie diese Mod nach der Charaktererstellung.'
       - lang: es
@@ -371,7 +371,7 @@ common:
       - lang: en
         text: 'Delete or deactivate. {0}'
       - lang: bg
-        text: 'За изтриване или деактивиране. {0}'
+        text: 'За изтриване или изключване. {0}'
       - lang: da
         text: 'Slet eller deaktiver. {0}'
       - lang: de
@@ -414,7 +414,7 @@ common:
       - lang: en
         text: 'When using **{0}**, it''s recommended that you deactivate or delete this ESP file but keep the resources (e.g. meshes, textures) installed with this mod.'
       - lang: bg
-        text: 'Когато използвате приставката **{0}**, трябва да деактивирате или изтриете този ESP файл, но да запазите неговите ресурси (триизмерни модели, текстури и други).'
+        text: 'Когато използвате приставката **{0}**, трябва да изключите или изтриете този ESP файл, но да запазите неговите ресурси (триизмерни модели, текстури и други).'
       - lang: da
         text: 'Når du bruger **{0}**, anbefales det, at du deaktiverer eller sletter denne ESP-fil, men beholder ressourcerne (f.eks. meshes, teksturer), der er installeret med dette mod.'
       - lang: de
@@ -494,7 +494,7 @@ common:
       - lang: en
         text: 'This plugin may be disabled after generating **{0}** with **{1}**.'
       - lang: bg
-        text: 'Тази приставка може да е деактивирана след създаването на **{0}** с **"{1}"**.'
+        text: 'Тази приставка може да е деактивирана след създаването на **{0}** с **„{1}“**.'
       - lang: de
         text: 'Dieses Plugin kann nach der Erzeugung von **{0}** mit **{1}** deaktiviert werden.'
       - lang: es
@@ -583,7 +583,7 @@ common:
       - lang: en
         text: 'This plugin isn''t an ESM, but it appears to contain navmeshes. This can lead to problems with NPC pathfinding. It is recommended to flag this plugin as **ESM** to avoid these problems. It might also be necessary to ensure that all references called by scripts in this plugin are flagged as **persistent**.'
       - lang: bg
-        text: 'Тази приставка не е ESM файл, но съдържа навигационни обекти. Това може да причини проблеми с навигацията на компютърните герои. Препоръчва се да отбележите тази приставка като **ESM** файл, за да избегнете тези проблеми. Необходимо е всички препратки от скриптовете да се отбележат като **непроменливи**.'
+        text: 'Тази приставка не е ESM файл, но съдържа навигационни мрежи. Това може да причини проблеми с навигацията на компютърните герои. Препоръчва се да отбележите тази приставка като **ESM** файл, за да избегнете тези проблеми. Необходимо е всички препратки от скриптовете да се отбележат като **непроменливи**.'
       - lang: de
         text: 'Dieses Plugin ist kein ESM, aber es scheint Navmeshes zu enthalten. Dies kann zu Problemen mit der NPC-Pfadfindung führen. Es wird empfohlen, dieses Plugin als **ESM** zu kennzeichnen, um diese Probleme zu vermeiden. Es könnte auch notwendig sein, sicherzustellen, dass alle Referenzen, die von Skripten in diesem Plugin aufgerufen werden, als **persistent** gekennzeichnet sind.'
       - lang: es
@@ -781,7 +781,7 @@ common:
       - lang: en
         text: 'This plugin is a **{0}**, but it contains FormIDs that do not match this type of Master. Using this plugin would have unpredictable consequences for your game and is therefore not recommended.'
       - lang: bg
-        text: 'Тази приставка е **{0}**, но съдържа „FormID“, който не съвпада с типа на основната. Използването на тази приставка може да причини непредвидими последици за Вашата игра и не се препоръчва.'
+        text: 'Тази приставка е **{0}**, но съдържа FormID, който не съвпада с типа на основната. Използването на тази приставка може да причини непредвидими последици за вашата игра и не се препоръчва.'
       - lang: de
         text: 'Dieses Plugin ist ein **{0}**, aber es enthält FormIDs, die nicht zu diesem Typ von Master passen. Die Verwendung dieses Plugins würde unvorhersehbare Folgen für Ihr Spiel haben und wird daher nicht empfohlen.'
       - lang: es
@@ -2100,7 +2100,7 @@ common:
       - lang: en
         text: 'Requires version **{0}** or greater of **{1}**.'
       - lang: bg
-        text: 'Изисква версия **{0}** или всяка следваща на **{1}**.'
+        text: 'Изисква версия **{0}** или всяка по-нова на **{1}**.'
       - lang: da
         text: 'Kræver version **{0}** eller en højere version af **{1}**.'
       - lang: de
@@ -2228,7 +2228,7 @@ common:
       - lang: en
         text: 'It is strongly recommended not to use mods that contain **deleted navmeshes** as they''re known to cause crashes. **Deleted navmeshes** must be corrected manually (a complex process that should be done by the mod author). More information on **deleted navmeshes** is provided [here](https://www.creationkit.com/index.php?title=Fixing_Navmesh_Deletion_Tutorial).'
       - lang: bg
-        text: 'Препоръчва се да избягвате модификации, които съдържат **изтрити навигационни обекти**, защото те могат да причинят проблеми. **Изтритите навигационни обекти** трябва да бъдат коригирани ръчно (това е сложен процес и не се препоръчва за начинаещи). Повече информация за **тях** може да намерите [тук](https://www.creationkit.com/index.php?title=Fixing_Navmesh_Deletion_Tutorial).'
+        text: 'Препоръчва се да избягвате модификации, които съдържат **изтрити навигационни мрежи**, защото те могат да причинят проблеми. **Изтритите навигационни мрежи** трябва да бъдат коригирани ръчно (това е сложен процес и не се препоръчва за начинаещи). Повече информация за **тях** може да намерите [тук](https://www.creationkit.com/index.php?title=Fixing_Navmesh_Deletion_Tutorial).'
       - lang: da
         text: 'Det er stærkt anbefalet, at du ikke bruger mods, der indeholder **deleted navmeshes**, da de er kendt for at forårsage nedbrud. **Deleted navmeshes** skal rettes manuelt (en kompleks proces, som bør udføres af mod forfatteren). Der findes flere oplysninger om **deleted navmeshes** [her](https://www.creationkit.com/index.php?title=Fixing_Navmesh_Deletion_Tutorial).'
       - lang: de
@@ -2300,7 +2300,7 @@ common:
       - lang: en
         text: '{0} does not support the usage of **{1}** plugins ingame, but your load order contains such plugins. In order to avoid irreversible damage to your game, it is recommended to not use **{1}** plugins.'
       - lang: bg
-        text: '{0} не поддържа използването на **{1}** приставки, но Вашият ред за зареждане съдържа такива приставки. Препоръчва се да не използвате **{1}** приставки, за да избегнете непоправими щети на Вашата игра.'
+        text: '{0} не поддържа използването на **{1}** приставки, но Вашият ред за зареждане съдържа такива приставки. Препоръчва се да не използвате **{1}** приставки, за да избегнете непоправими щети на вашата игра.'
       - lang: de
         text: '{0} unterstützt nicht die Verwendung von **{1}** Plugins im Spiel, aber Ihre Ladereihenfolge enthält solche Plugins. Um irreversible Schäden an Ihrem Spiel zu vermeiden, wird empfohlen, keine **{1}** Plugins zu verwenden.'
       - lang: es
@@ -2421,7 +2421,7 @@ common:
       - lang: en
         text: 'NVAC is installed under **NVSE/Plugins** but needs to be moved to **{0}/Plugins** for {0} to pick it up for {1}.'
       - lang: bg
-        text: 'NVAC е инсталирана в **NVSE/Plugins**, но трябва да бъде преместена в **{0}/Plugins** за да може {0} да използва нейните функции в {1}.'
+        text: 'NVAC е инсталирана в **NVSE/Plugins**, но трябва да бъде преместена в **{0}/Plugins**, за да може {0} да използва нейните функции в {1}.'
       - lang: da
         text: 'NVAC er installeret under **NVSE/Plugins**, men skal flyttes til **{0}/Plugins** for at {0} kan hente det til {1}.'
       - lang: de
