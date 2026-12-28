@@ -62,3 +62,4 @@ versionUpToDateX: '{0} on ajan tasalla.'
 versionXIncY: Lisäosien {0} ja {1} asennetut versiot eivät ole yhteensopivat toistensa kanssa.
 versionXofYorGreaterRequired: Vaati **{1}**:n version **{0}** tai uudemman.
 wildEdits: Tämä lisäosa sisältää [tarkoituksettomia muutoksia](https://tes5edit.github.io/docs/7-mod-cleaning-and-error-checking.html#WildEdits). Manuaalinen puhdistaminen voi olla tarpeen yhteensopivuuden takaamiseksi. {0}
+doNotCleanOBME: ''
