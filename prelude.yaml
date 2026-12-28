@@ -529,8 +529,12 @@ common:
     content:
       - lang: en
         text: 'Do not clean. TES4Edit does not support OBME and may remove records containing OBME data when cleaning.'
+      - lang: bg
+        text: 'Не почиствайте. „TES4Edit“ не поддържа OBME и може да премахне записи, съдържащи данни на OBME, при почистване.'
       - lang: de
         text: 'Nicht säubern. TES4Edit unterstützt OBME nicht und entfernt bei der Säuberung möglicherweise Datensätze, die OBME-Daten enthalten.'
+      - lang: sv
+        text: 'Rengör inte. TES4Edit har inte stöd för OBME och kan komma att ta bort poster som innehåller OBME-data vid rengöring.'
 
   - &essentialFiles
     type: warn
