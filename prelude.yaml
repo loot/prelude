@@ -8,6 +8,8 @@ common:
         text: 'Delete. Already included in {0}.'
       - lang: bg
         text: 'За изтриване. Включена е в {0}.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Slet. Allerede inkluderet i {0}.'
       - lang: de
@@ -50,6 +52,8 @@ common:
         text: 'Delete. Already included or otherwise fixed in {0}.'
       - lang: bg
         text: 'За изтриване. Приложена е в {0}.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Slet. Allerede inkluderet eller på anden måde rettet i {0}.'
       - lang: de
@@ -92,6 +96,8 @@ common:
         text: 'It''s highly recommended that you also use {0}.'
       - lang: bg
         text: 'Препоръчва се да използвате {0}.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Det er stærk anbefalet, at du også bruger {0}.'
       - lang: de
@@ -134,6 +140,8 @@ common:
         text: 'This plugin has compatibility issues with {0}. For more information, read this mod''s compatibility notes.'
       - lang: bg
         text: 'Тази приставка не е съвместима с {0}. За повече информация, прочетете бележките за съвместимост.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Dette plugin har kompatibilitetsproblemer med {0}. For mere information, læs dette mod''s kompatibilitetsnoter.'
       - lang: de
@@ -176,6 +184,8 @@ common:
         text: 'It is recommended that you read this mod''s [Compatibility Notes]({0}).'
       - lang: bg
         text: 'Препоръчва се да прочетете [бележките за съвместимост]({0}).'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Det anbefales, at du læser dette mod''s [Kompatibilitetsnoter]({0}).'
       - lang: de
@@ -218,6 +228,8 @@ common:
         text: 'It is recommended that you check the following compatibility patch compilation for this mod: {0}'
       - lang: bg
         text: 'Препоръчва се да проверите следните кръпки за съвместимост за тази модификация: {0}'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Vi anbefaler, at du tjekker følgende kompilering af kompatibilitetspatches til dette mod: {0}.'
       - lang: de
@@ -232,6 +244,8 @@ common:
         text: 'Si raccomanda di controllare la seguente compatibility patch compilation per questa mod: {0}'
       - lang: ja
         text: '次の互換性パッチを確認することをお勧めします: {0}'
+      - lang: ko
+        text: ''
       - lang: pl
         text: 'Jest rekomendowane żebyś sprawdził następujące kompatybilności patchu kompilacji dla tego moda: {0}'
       - lang: pt_BR
@@ -258,6 +272,10 @@ common:
         text: 'It is recommended that you check the following compatibility patch compilation for {0}: {1}'
       - lang: bg
         text: 'Препоръчва се да проверите следните кръпки за съвместимост за {0}: {1}'
+      - lang: cs
+        text: ''
+      - lang: da
+        text: ''
       - lang: de
         text: 'Es wird empfohlen, dass Sie die folgende Kompatibilitäts-Patch Zusammenstellung für {0} überprüfen: {1}'
       - lang: es
@@ -270,6 +288,10 @@ common:
         text: 'Si raccomanda di controllare la seguente compatibility patch compilation per {0}: {1}'
       - lang: ja
         text: '{0} の互換性パッチを確認することをお勧めします: {1}'
+      - lang: ko
+        text: ''
+      - lang: pl
+        text: ''
       - lang: pt_BR
         text: 'É recomendado que você verifique a seguinte compilação do patch de compatibilidade para {0}: {1}'
       - lang: pt_PT
@@ -294,6 +316,8 @@ common:
         text: 'This file is corrupt and should not be used.'
       - lang: bg
         text: 'Този файл е повреден и не трябва да се използва.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Denne fil er beskadiget og bør ikke anvendes.'
       - lang: de
@@ -336,6 +360,10 @@ common:
         text: 'Deactivate and/or uninstall this mod after character creation.'
       - lang: bg
         text: 'Деактивирайте или премахнете тази модификация след създаването на героя.'
+      - lang: cs
+        text: ''
+      - lang: da
+        text: ''
       - lang: de
         text: 'Deaktivieren und/oder deinstallieren Sie diese Mod nach der Charaktererstellung.'
       - lang: es
@@ -348,6 +376,10 @@ common:
         text: 'Disattiva e/o disinstalla questa mod dopo la creazione del personaggio.'
       - lang: ja
         text: 'キャラクター作成後、この Mod を非アクティブにするかアンインストールしてください。'
+      - lang: ko
+        text: ''
+      - lang: pl
+        text: ''
       - lang: pt_BR
         text: 'Desative e/ou desinstale este mod após a criação do personagem.'
       - lang: pt_PT
@@ -372,6 +404,8 @@ common:
         text: 'Delete or deactivate. {0}'
       - lang: bg
         text: 'За изтриване или деактивиране. {0}'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Slet eller deaktiver. {0}'
       - lang: de
@@ -415,6 +449,8 @@ common:
         text: 'When using **{0}**, it''s recommended that you deactivate or delete this ESP file but keep the resources (e.g. meshes, textures) installed with this mod.'
       - lang: bg
         text: 'Когато използвате приставката **{0}**, трябва да деактивирате или изтриете този ESP файл, но да запазите неговите ресурси (триизмерни модели, текстури и други).'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Når du bruger **{0}**, anbefales det, at du deaktiverer eller sletter denne ESP-fil, men beholder ressourcerne (f.eks. meshes, teksturer), der er installeret med dette mod.'
       - lang: de
@@ -457,6 +493,10 @@ common:
         text: 'This file is deprecated and should no longer be used.'
       - lang: bg
         text: 'Тази приставка е остаряла и не трябва да се използва.'
+      - lang: cs
+        text: ''
+      - lang: da
+        text: ''
       - lang: de
         text: 'Diese Datei ist veraltet und sollte nicht mehr verwendet werden.'
       - lang: es
@@ -469,6 +509,8 @@ common:
         text: 'Questo file è obsoleto e non dovrebbe essere più usato.'
       - lang: ja
         text: '非推奨のファイルです。使用しないでください。'
+      - lang: ko
+        text: ''
       - lang: pl
         text: 'Ten plik jest przestarzały i nie powinien być już używany.'
       - lang: pt_BR
@@ -495,6 +537,10 @@ common:
         text: 'This plugin may be disabled after generating **{0}** with **{1}**.'
       - lang: bg
         text: 'Тази приставка може да е деактивирана след създаването на **{0}** с **"{1}"**.'
+      - lang: cs
+        text: ''
+      - lang: da
+        text: ''
       - lang: de
         text: 'Dieses Plugin kann nach der Erzeugung von **{0}** mit **{1}** deaktiviert werden.'
       - lang: es
@@ -507,6 +553,10 @@ common:
         text: 'Questo plugin potrebbe essere disabilitato dopo aver generato **{0}** con **{1}**.'
       - lang: ja
         text: 'このプラグインは **{1}** で **{0}** を生成すると無効化される場合があります。'
+      - lang: ko
+        text: ''
+      - lang: pl
+        text: ''
       - lang: pt_BR
         text: 'Este plugin pode ser desativado após gerar **{0}** com **{1}**.'
       - lang: pt_PT
@@ -531,10 +581,42 @@ common:
         text: 'Do not clean. TES4Edit does not support OBME and may remove records containing OBME data when cleaning.'
       - lang: bg
         text: 'Не почиствайте. „TES4Edit“ не поддържа OBME и може да премахне записи, съдържащи данни на OBME, при почистване.'
+      - lang: cs
+        text: ''
+      - lang: da
+        text: ''
       - lang: de
         text: 'Nicht säubern. TES4Edit unterstützt OBME nicht und entfernt bei der Säuberung möglicherweise Datensätze, die OBME-Daten enthalten.'
+      - lang: es
+        text: ''
+      - lang: fi
+        text: ''
+      - lang: fr
+        text: ''
+      - lang: it
+        text: ''
+      - lang: ja
+        text: ''
+      - lang: ko
+        text: ''
+      - lang: pl
+        text: ''
+      - lang: pt_BR
+        text: ''
+      - lang: pt_PT
+        text: ''
+      - lang: ru
+        text: ''
       - lang: sv
         text: 'Rengör inte. TES4Edit har inte stöd för OBME och kan komma att ta bort poster som innehåller OBME-data vid rengöring.'
+      - lang: ta
+        text: ''
+      - lang: tr_TR
+        text: ''
+      - lang: uk_UA
+        text: ''
+      - lang: zh_CN
+        text: ''
 
   - &essentialFiles
     type: warn
@@ -543,6 +625,8 @@ common:
         text: 'Another mod seems to be overwriting one of this mod''s essential files. Please ensure you''re using this mod''s version of {0} or a compatible version if available.'
       - lang: bg
         text: 'Някои от файловете на тази модификация са презаписани. Моля, използвайте {0} или друга съвместима версия.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Det ser ud til at et andet mod overskriver dette mods kernefiler. Sørg venligst for at du bruger denne mod''s version af {0} eller en kompatibel version, hvis den er tilgængelig.'
       - lang: de
@@ -557,6 +641,8 @@ common:
         text: 'Sembra che ci sia una mod che sovrascrive uno dei file fondamentali di questa mod. Assicurati di usare questa versione della mod {0} o una versione compatibile, se disponibile.'
       - lang: ja
         text: '必須ファイルが別の Mod によって上書きされているようです。この Mod の {0} バージョン、あるいは互換バージョンがある場合、必ずそちらを使用してください。'
+      - lang: ko
+        text: ''
       - lang: pl
         text: 'Inny mod wydaje się nadpisywać jeden z podstawowych plików tego moda. Upewnij się, że używasz wersji {0} tego moda lub wersji kompatybilnej, jeśli jest dostępna.'
       - lang: pt_BR
@@ -584,12 +670,26 @@ common:
         text: 'This plugin isn''t an ESM, but it appears to contain navmeshes. This can lead to problems with NPC pathfinding. It is recommended to flag this plugin as **ESM** to avoid these problems. It might also be necessary to ensure that all references called by scripts in this plugin are flagged as **persistent**.'
       - lang: bg
         text: 'Тази приставка не е ESM файл, но съдържа навигационни обекти. Това може да причини проблеми с навигацията на компютърните герои. Препоръчва се да отбележите тази приставка като **ESM** файл, за да избегнете тези проблеми. Необходимо е всички препратки от скриптовете да се отбележат като **непроменливи**.'
+      - lang: cs
+        text: ''
+      - lang: da
+        text: ''
       - lang: de
         text: 'Dieses Plugin ist kein ESM, aber es scheint Navmeshes zu enthalten. Dies kann zu Problemen mit der NPC-Pfadfindung führen. Es wird empfohlen, dieses Plugin als **ESM** zu kennzeichnen, um diese Probleme zu vermeiden. Es könnte auch notwendig sein, sicherzustellen, dass alle Referenzen, die von Skripten in diesem Plugin aufgerufen werden, als **persistent** gekennzeichnet sind.'
       - lang: es
         text: 'Este plugin no es un ESM, pero parece contener navmeshes. Esto puede provocar problemas con el pathfinding de los NPCs. Se recomienda marcar este plugin como **ESM** para evitar estos problemas. También puede ser necesario asegurarse de que todas las referencias invocadas por scripts en este plugin están marcadas como **persistentes**.'
       - lang: fi
         text: 'Tämä liitännäinen ei ole ESM, mutta se näyttää sisältävän navmeshejä. Tämä voi johtaa ongelmiin NPC-polkujen etsinnässä. On suositeltavaa merkitä tämä lisäosa **ESM:ksi** näiden ongelmien välttämiseksi. Voi myös olla tarpeen varmistaa, että kaikki tämän lisäosan komentosarjojen kutsumat viittaukset merkitään **pysyviksi**.'
+      - lang: fr
+        text: ''
+      - lang: it
+        text: ''
+      - lang: ja
+        text: ''
+      - lang: ko
+        text: ''
+      - lang: pl
+        text: ''
       - lang: pt_BR
         text: 'Esse plugin não é um ESM, mas parece conter navmeshes. Isso pode levar a problemas com a localização de NPCs. Recomenda-se marcar esse plugin como **ESM** para evitar esses problemas. Também pode ser necessário garantir que todas as referências chamadas por scripts nesse plugin sejam marcadas como **persistentes**.'
       - lang: pt_PT
@@ -614,6 +714,8 @@ common:
         text: '{0} is included with this mod.'
       - lang: bg
         text: 'Приставката {0} е включена в тази модификация.'
+      - lang: cs
+        text: ''
       - lang: da
         text: '{0} er inkluderet i dette mod.'
       - lang: de
@@ -656,6 +758,8 @@ common:
         text: 'Language: {0}'
       - lang: bg
         text: 'Език: {0}'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Sprog: {0}'
       - lang: de
@@ -698,6 +802,8 @@ common:
         text: 'Only use this plugin once the main quest of the game has been completed.'
       - lang: bg
         text: 'Използвайте тази приставка само след завършване на основната мисия на играта.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Brug kun dette plugin, når hovedmissionen i spillet er fuldført.'
       - lang: de
@@ -740,6 +846,8 @@ common:
         text: 'The **{0}** master must be reassigned to **{1}**.'
       - lang: bg
         text: '**{0}** трябва да бъде преназначен като **{1}**.'
+      - lang: cs
+        text: ''
       - lang: da
         text: '**{0}**-masteren skal overdrages til **{1}**.'
       - lang: de
@@ -782,12 +890,26 @@ common:
         text: 'This plugin is a **{0}**, but it contains FormIDs that do not match this type of Master. Using this plugin would have unpredictable consequences for your game and is therefore not recommended.'
       - lang: bg
         text: 'Тази приставка е **{0}**, но съдържа „FormID“, който не съвпада с типа на основната. Използването на тази приставка може да причини непредвидими последици за Вашата игра и не се препоръчва.'
+      - lang: cs
+        text: ''
+      - lang: da
+        text: ''
       - lang: de
         text: 'Dieses Plugin ist ein **{0}**, aber es enthält FormIDs, die nicht zu diesem Typ von Master passen. Die Verwendung dieses Plugins würde unvorhersehbare Folgen für Ihr Spiel haben und wird daher nicht empfohlen.'
       - lang: es
         text: 'Este plugin es un **{0}**, pero contiene FormIDs que no coinciden con este tipo de Master. El uso de este plugin tendría consecuencias impredecibles para su juego y por lo tanto no se recomienda.'
       - lang: fi
         text: 'Tämä liitännäinen on **{0}**, mutta se sisältää FormID-tunnuksia, jotka eivät vastaa tätä Master-tyyppiä. Tämän lisäosan käytöllä olisi arvaamattomia seurauksia pelillesi, joten sitä ei suositella.'
+      - lang: fr
+        text: ''
+      - lang: it
+        text: ''
+      - lang: ja
+        text: ''
+      - lang: ko
+        text: ''
+      - lang: pl
+        text: ''
       - lang: pt_BR
         text: 'Esse plugin é um **{0}**, mas contém FormIDs que não correspondem a esse tipo de Mestre. O uso desse plugin teria consequências imprevisíveis para seu jogo e, portanto, não é recomendado.'
       - lang: pt_PT
@@ -798,6 +920,8 @@ common:
         text: 'Denna insticksmodul är en **{0}**, men innehåller FormID som inte matchar denna typ av Mästare. Att använda denna insticksmodul skulle ha oförutsägbara konsekvenser för ditt spel och rekommenderas därmed inte.'
       - lang: ta
         text: 'இந்தச் சொருகி **{0}** ஆகும், ஆனால் அதில் இந்த வகை மாச்டருடன் பொருந்தாத ஃபார்மிட்கள் உள்ளன. இந்தச் சொருகி பயன்படுத்துவது உங்கள் விளையாட்டுக்குக் கணிக்க முடியாத விளைவுகளை ஏற்படுத்தும், எனவே இது பரிந்துரைக்கப்படவில்லை.'
+      - lang: tr_TR
+        text: ''
       - lang: uk_UA
         text: 'Цей плагін є **{0}**, але містить невідповідні для цього типу майстру. Використання цього плагіну не рекомендоване через можливі непередбачувані наслідки для вашої гри.'
       - lang: zh_CN
@@ -812,6 +936,8 @@ common:
         text: 'It appears you have installed **{1}**, but some of its requirements seem to be missing. Please ensure you have correctly installed **{0}**.'
       - lang: bg
         text: 'Инсталирали сте **{1}**, но някои от нейните изисквания не са изпълнени. Моля, инсталирайте **{0}** отново.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Det ser ud til, at du har installeret **{1}**, men at nogle af kravene ikke er opfyldt. Sørg for, at du har installeret **{0}**.'
       - lang: de
@@ -854,6 +980,8 @@ common:
         text: 'Some of this plugin''s requirements seem to be missing. Please ensure you have correctly installed **{0}**.'
       - lang: bg
         text: 'Някои от изискванията на приставката не са изпълнени. Моля, инсталирайте **{0}** отново.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Nogle af kravene til dette plugin mangles. Kontroller venligst, at du har installeret **{0}** korrekt.'
       - lang: de
@@ -896,6 +1024,8 @@ common:
         text: 'This plugin is a modding resource and should not be used in-game.'
       - lang: bg
         text: 'Тази приставка е ресурс за модифициране и не трябва да се използва по време на игра.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Dette plugin er en moddingressource og bør ikke bruges i spillet.'
       - lang: de
@@ -938,6 +1068,8 @@ common:
         text: 'Move {0} from {1} to {2}.'
       - lang: bg
         text: 'Преместете {0} от {1} в {2}.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Flyt {0} fra {1} til {2}.'
       - lang: de
@@ -980,6 +1112,8 @@ common:
         text: 'Obsolete. Update to the latest version. {0}'
       - lang: bg
         text: 'Стара версия. Моля, обновете приставката. {0}'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Forældet. Opdatér til den nyeste version. {0}'
       - lang: de
@@ -1023,6 +1157,8 @@ common:
         text: 'This plugin is optional.'
       - lang: bg
         text: 'Тази приставка не е задължителна.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Dette plugin er valgfrit.'
       - lang: de
@@ -1065,6 +1201,8 @@ common:
         text: 'You seem to be using **{0}**, but you have not enabled a compatibility patch for this mod. A third party patch is available here: {1}'
       - lang: bg
         text: 'Използвате **{0}**, но се изисква кръпка за съвместимост. Тя е налична от: {1}'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Det ser ud til, at du bruger **{0}**, men du har ikke aktiveret en kompatibilitetspatch for dette mod. En tredjepartspatch er tilgængelig her: {1}'
       - lang: de
@@ -1107,6 +1245,8 @@ common:
         text: '{0} patcher script available here: {1}'
       - lang: bg
         text: 'Скриптът за кръпки {0} е наличен от: {1}'
+      - lang: cs
+        text: ''
       - lang: da
         text: '{0} patcher-scriptet er tilgængeligt her: {1}'
       - lang: de
@@ -1149,6 +1289,8 @@ common:
         text: 'You seem to be using **{0}**, but you have not enabled a compatibility patch for this mod. A compatibility patch is included with this plugin''s installer.'
       - lang: bg
         text: 'Използвате **{0}**, но се изисква кръпка за съвместимост. Тя е налична от инсталационния файл на приставката.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Det ser ud til, at du bruger **{0}**, men du har ikke aktiveret en kompatibilitetspatch for dette mod. En kompatibilitetspatch er inkluderet i dette plugin''s installationsprogram.'
       - lang: de
@@ -1191,6 +1333,8 @@ common:
         text: 'This patch is outdated and may not be compatible with the latest version of the patched mod.'
       - lang: bg
         text: 'Тази кръпка е остаряла и може да не е съвместима с последната версия на модификацията.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Denne patch er forældet og er muligvis ikke kompatibel med den nyeste version af det patched mod.'
       - lang: de
@@ -1205,6 +1349,8 @@ common:
         text: 'Questa patch è obsoleta e potrebbe non essere compatibile con l''ultima versione della mod patchata.'
       - lang: ja
         text: '旧式のパッチです。パッチが適用された Mod の最新版とは両立できない可能性があります。'
+      - lang: ko
+        text: ''
       - lang: pl
         text: 'Ten patch jest nieaktualny i może nie być kompatybilny z najnowszą wersją poprawionego moda.'
       - lang: pt_BR
@@ -1231,6 +1377,8 @@ common:
         text: 'You seem to be using **{0}**, but you have not enabled a compatibility patch for this mod. A compatibility patch is provided on this plugin''s mod page.'
       - lang: bg
         text: 'Използвате **{0}**, но се изисква кръпка за съвместимост. Тя е налична от Интернет страницата на приставката.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Det ser ud til, at du bruger **{0}**, men du har ikke aktiveret en kompatibilitetspatch for dette mod. Der findes en kompatibilitetspatch på dette plugin''s mod-side.'
       - lang: de
@@ -1273,6 +1421,8 @@ common:
         text: 'A patch is required to make this mod fully compatible with {0}. None is currently available for download.'
       - lang: bg
         text: 'Тази модификация изисква кръпка за съвместимост с приставката {0}. Няма налична кръпка за съвместимост.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Der kræves en patch for at gøre dette mod fuldt kompatibelt med {0}. Der er ingen tilgængelig til download i øjeblikket.'
       - lang: de
@@ -1315,6 +1465,8 @@ common:
         text: 'Update Patch available: {0}'
       - lang: bg
         text: 'Налична е обновена кръпка: {0}'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Opdateringspatch tilgængelig: {0}'
       - lang: de
@@ -1357,6 +1509,8 @@ common:
         text: 'Rename this file to {0}.'
       - lang: bg
         text: 'Преименувайте този файл на {0}.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Omdøb denne fil til {0}.'
       - lang: de
@@ -1399,6 +1553,8 @@ common:
         text: 'You need to rename {0} to {1} or this mod won''t work.'
       - lang: bg
         text: 'Трябва да преименувате {0} на {1}, в противен случай модификацията няма да работи.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Du skal omdøbe {0} til {1}, ellers vil dette mod ikke fungere.'
       - lang: de
@@ -1442,6 +1598,8 @@ common:
         text: 'A **Mod Configuration Menu** is required for this mod to be fully functional. An **MCM** can be added by installing {0}.'
       - lang: bg
         text: 'Тази модификация изисква **меню за конфигуриране на модификациите** за някои от неговите функции. Може да добавите **МКМ** с инсталиране на {0}.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'En **Mod-konfigurationsmenu** er nødvendig for at dette mod kan fungere korrekt. En **MCM** kan opnås ved at installere {0}.'
       - lang: de
@@ -1484,6 +1642,8 @@ common:
         text: 'Requires resources (e.g. meshes, textures; not plugins) from {0}.'
       - lang: bg
         text: 'Изисква ресурси (триизмерни модели и текстури, без приставки) от {0}.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Kræver ressourcer (f.eks. meshes, teksturer; ikke plugins) fra {0}.'
       - lang: de
@@ -1526,6 +1686,8 @@ common:
         text: 'Requires: {0}'
       - lang: bg
         text: 'Изисква: {0}'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Kræver: {0}'
       - lang: de
@@ -1568,6 +1730,8 @@ common:
         text: 'It appears you have **{0}** installed. Remember to run **{1}** every time you have installed or uninstalled {2}, or a {2}-based mod.'
       - lang: bg
         text: 'Инсталирали сте **{0}**. Използвайте **{1}** всеки път, когато променяте {2} или модификации, свързани с {2}.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Det ser ud til, at du har **{0}** installeret. Husk at køre **{1}** hver gang du har installeret eller afinstalleret {2} eller en {2}-baseret mod.'
       - lang: de
@@ -1610,6 +1774,8 @@ common:
         text: 'If you add, remove, or update plugins that alter WRLD/CELL records, remember to update this module with **xLODGen**.'
       - lang: bg
         text: 'Ако добавите, премахнете или обновите приставки, които променят записите WRLD и CELL, трябва да обновите този модул с **„xLODGen“**.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Hvis du tilføjer, fjerner eller opdaterer plugins, der ændrer WRLD/CELL-poster, skal du huske at opdatere dette modul med **xLODGen**.'
       - lang: de
@@ -1653,12 +1819,26 @@ common:
         text: 'This plugin has been changed from **{0}** to **{1}**.'
       - lang: bg
         text: 'Тази приставка е променена от **{0}** на **{1}**.'
+      - lang: cs
+        text: ''
+      - lang: da
+        text: ''
       - lang: de
         text: 'Dieses Plugin wurde von **{0}** zu **{1}** geändert.'
       - lang: es
         text: 'Este plugin ha cambiado de **{0}** a **{1}**.'
       - lang: fi
         text: 'Tämä liitännäinen on muutettu **{0}**:sta **{1}**:ksi.'
+      - lang: fr
+        text: ''
+      - lang: it
+        text: ''
+      - lang: ja
+        text: ''
+      - lang: ko
+        text: ''
+      - lang: pl
+        text: ''
       - lang: pt_BR
         text: 'Esse plugin foi alterado de **{0}** para **{1}**.'
       - lang: pt_PT
@@ -1669,6 +1849,8 @@ common:
         text: 'Denna insticksmodul har ändrats från **{0}** till **{1}**.'
       - lang: ta
         text: 'இந்தச் சொருகி **{0}** இலிருந்து **{1}** ஆக மாற்றப்பட்டுள்ளது.'
+      - lang: tr_TR
+        text: ''
       - lang: uk_UA
         text: 'Цей плагін було змінено з **{0}** на **{1}**.'
       - lang: zh_CN
@@ -1684,6 +1866,8 @@ common:
         text: 'A Bashed Patch tweak can be used instead of this plugin. {0}'
       - lang: bg
         text: 'Може да използвате кръпка на „Bash“ вместо тази приставка. {0}'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Du kan bruge en Bashed Patch tweak i stedet for dette plugin. {0}'
       - lang: de
@@ -1728,6 +1912,8 @@ common:
         text: 'An INI tweak can be used instead of this plugin. {0}'
       - lang: bg
         text: 'Може да използвате параметрите на INI файла вместо тази приставка. {0}'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Der kan bruges en INI-indstilling i stedet for dette plugin. {0}'
       - lang: de
@@ -1771,6 +1957,8 @@ common:
         text: 'Use {0} instead.'
       - lang: bg
         text: 'Може да използвате {0}.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Brug {0} i stedet.'
       - lang: de
@@ -1813,6 +2001,8 @@ common:
         text: 'Use only one {0}.'
       - lang: bg
         text: 'Използвайте само една {0}.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Brug kun én {0}.'
       - lang: de
@@ -1855,6 +2045,8 @@ common:
         text: 'Use {0} version.'
       - lang: bg
         text: 'Използвайте версията {0}.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Brug {0} version.'
       - lang: de
@@ -1897,6 +2089,8 @@ common:
         text: 'Use non-{0} version.'
       - lang: bg
         text: 'Използвайте версията, която не е за {0}.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Brug en ikke-{0} version.'
       - lang: de
@@ -1939,6 +2133,8 @@ common:
         text: 'It appears you do not have the latest version of {0}. Some mods may require functionality added in the latest version of {0} to work.'
       - lang: bg
         text: 'Инсталирайте последната версия на {0}. Някои модификации може да изискват последната версия на {0} за да работят.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Det ser ud til, at du ikke har den nyeste version af {0}. Nogle mods kan kræve funktionalitet, der er tilføjet i den nyeste version af {0}, for at fungere.'
       - lang: de
@@ -1981,6 +2177,10 @@ common:
         text: 'Delete {0} from {1}. {2}''s version must take precedence.'
       - lang: bg
         text: 'Изтрийте {0} от {1}. Версията на {2} е с предимство.'
+      - lang: cs
+        text: ''
+      - lang: da
+        text: ''
       - lang: de
         text: 'Löschen Sie {0} von {1}. Die Version von {2} muss Vorrang haben.'
       - lang: es
@@ -1993,6 +2193,10 @@ common:
         text: 'Elimina {0} da {1}. La versione di {2} deve avere la precedenza.'
       - lang: ja
         text: '{1} から {0} を削除してください。{2} のものを優先させる必要があります。'
+      - lang: ko
+        text: ''
+      - lang: pl
+        text: ''
       - lang: pt_BR
         text: 'Delete {0} de {1}. A versão de {2} deve ter precedência.'
       - lang: pt_PT
@@ -2017,6 +2221,8 @@ common:
         text: 'Your {0} is up-to-date.'
       - lang: bg
         text: '{0} е актуална.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Din {0} er opdateret.'
       - lang: de
@@ -2059,6 +2265,8 @@ common:
         text: 'Your installed version of {0} is not compatible with your version of {1}.'
       - lang: bg
         text: 'Инсталираната версия на {0} не е съвместима с версията на {1}.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Din installerede version af {0} er ikke kompatibel med din version af {1}.'
       - lang: de
@@ -2101,6 +2309,8 @@ common:
         text: 'Requires version **{0}** or greater of **{1}**.'
       - lang: bg
         text: 'Изисква версия **{0}** или всяка следваща на **{1}**.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Kræver version **{0}** eller en højere version af **{1}**.'
       - lang: de
@@ -2143,6 +2353,8 @@ common:
         text: 'This plugin contains [wild edits](https://tes5edit.github.io/docs/7-mod-cleaning-and-error-checking.html#WildEdits) and may require additional manual cleaning to not interfere with other mods. {0}'
       - lang: bg
         text: 'Тази приставка съдържа [диви редакции](https://tes5edit.github.io/docs/7-mod-cleaning-and-error-checking.html#WildEdits) и може да изисква допълнително ръчно почистване. {0}'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Dette plugin indeholder [ukontrollerede redigeringer](https://tes5edit.github.io/docs/7-mod-cleaning-and-error-checking.html#WildEdits) og kan behøve yderligere manuel oprydning for ikke at forstyrre andre mods. {0}'
       - lang: de
@@ -2187,6 +2399,8 @@ common:
         text: 'A guide to cleaning plugins using xEdit can be found [here](https://tes5edit.github.io/docs/7-mod-cleaning-and-error-checking.html#ThreeEasyStepstocleanMods).'
       - lang: bg
         text: 'Информация за почистване на приставките в „xEdit“ може да намерите [тук](https://tes5edit.github.io/docs/7-mod-cleaning-and-error-checking.html#ThreeEasyStepstocleanMods).'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'En vejledning i rensning af plugins med xEdit kan findes [her](https://tes5edit.github.io/docs/7-mod-cleaning-and-error-checking.html#ThreeEasyStepstocleanMods).'
       - lang: de
@@ -2229,6 +2443,8 @@ common:
         text: 'It is strongly recommended not to use mods that contain **deleted navmeshes** as they''re known to cause crashes. **Deleted navmeshes** must be corrected manually (a complex process that should be done by the mod author). More information on **deleted navmeshes** is provided [here](https://www.creationkit.com/index.php?title=Fixing_Navmesh_Deletion_Tutorial).'
       - lang: bg
         text: 'Препоръчва се да избягвате модификации, които съдържат **изтрити навигационни обекти**, защото те могат да причинят проблеми. **Изтритите навигационни обекти** трябва да бъдат коригирани ръчно (това е сложен процес и не се препоръчва за начинаещи). Повече информация за **тях** може да намерите [тук](https://www.creationkit.com/index.php?title=Fixing_Navmesh_Deletion_Tutorial).'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Det er stærkt anbefalet, at du ikke bruger mods, der indeholder **deleted navmeshes**, da de er kendt for at forårsage nedbrud. **Deleted navmeshes** skal rettes manuelt (en kompleks proces, som bør udføres af mod forfatteren). Der findes flere oplysninger om **deleted navmeshes** [her](https://www.creationkit.com/index.php?title=Fixing_Navmesh_Deletion_Tutorial).'
       - lang: de
@@ -2272,12 +2488,26 @@ common:
         text: 'Changing the type of an existing plugin isn''t supported. Additional details are provided [here]({0}).'
       - lang: bg
         text: 'Промяната на типа на съществуваща приставка не се поддържа. Повече информация може да намерите [тук]({0}).'
+      - lang: cs
+        text: ''
+      - lang: da
+        text: ''
       - lang: de
         text: 'Das Ändern des Typs eines bestehenden Plugins wird nicht unterstützt. Weitere Einzelheiten sind [hier]({0}) zu finden.'
       - lang: es
         text: 'No es posible cambiar el tipo de un plugin existente. Se proporcionan detalles adicionales [aquí]({0}).'
       - lang: fi
         text: 'Olemassa olevan laajennuksen tyypin vaihtamista ei tueta. Lisätietoja on [tässä]({0}).'
+      - lang: fr
+        text: ''
+      - lang: it
+        text: ''
+      - lang: ja
+        text: ''
+      - lang: ko
+        text: ''
+      - lang: pl
+        text: ''
       - lang: pt_BR
         text: 'Não há suporte para a alteração do tipo de um plugin existente. Detalhes adicionais são fornecidos [aqui]({0}).'
       - lang: pt_PT
@@ -2288,6 +2518,8 @@ common:
         text: 'Att ändra typen för en befintligt insticksmodul stöds inte. Ytterligare detaljer finns [här]({0}).'
       - lang: ta
         text: 'ஏற்கனவே உள்ள சொருகி வகையை மாற்றுவது ஆதரிக்கப்படவில்லை. கூடுதல் விவரங்கள் வழங்கப்படுகின்றன [இங்கே]({0}).'
+      - lang: tr_TR
+        text: ''
       - lang: uk_UA
         text: 'Зміна типу існуючого плагіна не підтримується. Додаткова інформація доступна [тут]({0}).'
       - lang: zh_CN
@@ -2301,12 +2533,26 @@ common:
         text: '{0} does not support the usage of **{1}** plugins ingame, but your load order contains such plugins. In order to avoid irreversible damage to your game, it is recommended to not use **{1}** plugins.'
       - lang: bg
         text: '{0} не поддържа използването на **{1}** приставки, но Вашият ред за зареждане съдържа такива приставки. Препоръчва се да не използвате **{1}** приставки, за да избегнете непоправими щети на Вашата игра.'
+      - lang: cs
+        text: ''
+      - lang: da
+        text: ''
       - lang: de
         text: '{0} unterstützt nicht die Verwendung von **{1}** Plugins im Spiel, aber Ihre Ladereihenfolge enthält solche Plugins. Um irreversible Schäden an Ihrem Spiel zu vermeiden, wird empfohlen, keine **{1}** Plugins zu verwenden.'
       - lang: es
         text: '{0} no soporta el uso de **{1}** plugins en el juego, pero su orden de carga contiene dichos plugins. Para evitar daños irreversibles en el juego, se recomienda no utilizar plugins **{1}**.'
       - lang: fi
         text: '{0} ei tue **{1}**-liitännäisten käyttöä pelissä, mutta lataustilauksesi sisältää sellaisia liitännäisiä. Jotta vältät peruuttamattomat vauriot pelillesi, on suositeltavaa olla käyttämättä **{1}**-liitännäisiä.'
+      - lang: fr
+        text: ''
+      - lang: it
+        text: ''
+      - lang: ja
+        text: ''
+      - lang: ko
+        text: ''
+      - lang: pl
+        text: ''
       - lang: pt_BR
         text: '{0} não é compatível com o uso de plugins **{1}** no jogo, mas sua ordem de carregamento contém esses plugins. Para evitar danos irreversíveis ao seu jogo, é recomendável não usar plugins **{1}**.'
       - lang: pt_PT
@@ -2317,6 +2563,8 @@ common:
         text: '{0} stöder inte användningen av **{1}**-insticksmoduler i spelet, men din laddningsordning innehåller sådana insticksmoduler. För att undvika oåterkalleliga skador på ditt spel rekommenderas det att inte använda **{1}**-insticksmoduler.'
       - lang: ta
         text: '{0} செருகுநிரல்களின் **{1}** பயன்பாட்டை ஆதரிக்காது, ஆனால் உங்கள் ஏற்று வரிசையில் அத்தகைய செருகுநிரல்கள் உள்ளன. உங்கள் விளையாட்டுக்கு மாற்ற முடியாத சேதத்தைத் தவிர்ப்பதற்காக, **{1}** செருகுநிரல்களைப் பயன்படுத்த வேண்டாம் என்று பரிந்துரைக்கப்படுகிறது.'
+      - lang: tr_TR
+        text: ''
       - lang: uk_UA
         text: '{0} не підтримує використання **{1}** плагінів у грі, але ваш набір модів має подібні файли. Радимо не користуватися **{1}** плагінами задля уникнення невідворотного пошкодження вашої гри.'
       - lang: zh_CN
@@ -2333,6 +2581,8 @@ common:
         text: '{0} is incompatible with {1}, but both are present.'
       - lang: bg
         text: '{0} не е съвместима с {1}, но и двете са налични.'
+      - lang: cs
+        text: ''
       - lang: da
         text: '{0} er ikke inkompatibelt med {1}, men begge filer er til stede.'
       - lang: de
@@ -2379,6 +2629,8 @@ common:
         text: '[Latest LOOT thread]({0}).'
       - lang: bg
         text: '[Форумът на LOOT]({0}).'
+      - lang: cs
+        text: ''
       - lang: da
         text: '[Seneste LOOT-tråd]({0}).'
       - lang: de
@@ -2422,6 +2674,8 @@ common:
         text: 'NVAC is installed under **NVSE/Plugins** but needs to be moved to **{0}/Plugins** for {0} to pick it up for {1}.'
       - lang: bg
         text: 'NVAC е инсталирана в **NVSE/Plugins**, но трябва да бъде преместена в **{0}/Plugins** за да може {0} да използва нейните функции в {1}.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'NVAC er installeret under **NVSE/Plugins**, men skal flyttes til **{0}/Plugins** for at {0} kan hente det til {1}.'
       - lang: de
@@ -2468,12 +2722,26 @@ common:
         text: 'You have installed {0}, but since {1} version {2} this is no longer needed.'
       - lang: bg
         text: 'Инсталирали сте {0}, но от {1} версия {2} това вече не е необходимо.'
+      - lang: cs
+        text: ''
+      - lang: da
+        text: ''
       - lang: de
         text: 'Sie haben {0} installiert, aber seit {1} Version {2} wird dies nicht mehr benötigt.'
       - lang: es
         text: 'Has instalado {0}, pero desde {1} la versión {2} ya no es necesaria.'
       - lang: fi
         text: 'Olet asentanut {0}:n, mutta {1} versiosta {2}, tätä ei enää tarvita.'
+      - lang: fr
+        text: ''
+      - lang: it
+        text: ''
+      - lang: ja
+        text: ''
+      - lang: ko
+        text: ''
+      - lang: pl
+        text: ''
       - lang: pt_BR
         text: 'Você instalou {0}, mas desde {1} versão {2} isso não é mais necessário.'
       - lang: pt_PT
@@ -2484,6 +2752,8 @@ common:
         text: 'Du har installerat {0}, men sedan {1} version {2} behövs inte detta längre.'
       - lang: ta
         text: 'நீங்கள் {0} நிறுவியுள்ளீர்கள், ஆனால் {1} பதிப்பு {2} இது இனி தேவையில்லை.'
+      - lang: tr_TR
+        text: ''
       - lang: uk_UA
         text: 'Ви встановили {0}, але з версії {2} {1} це вже непотрібно.'
       - lang: zh_CN
@@ -2501,6 +2771,8 @@ common:
         text: 'You have installed an {0} plugin but {0} was not found! See {0} download page: {1}.'
       - lang: bg
         text: 'Инсталирали сте приставката {0}, но {0} липсва! Отворете Интернет страницата на {0}: {1}.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Du har installeret et {0} plugin, men {0} blev ikke fundet! Se {0} download-siden: {1}.'
       - lang: de
@@ -2546,6 +2818,8 @@ common:
         text: 'It appears you have installed **{0}**, but its required scripts seem to be missing. Please ensure you have correctly installed the scripts bundled with the **{1}** installation archive.'
       - lang: bg
         text: 'Инсталирали сте **{0}**, но неговите скриптове липсват. Моля, инсталирайте **{1}** отново.'
+      - lang: cs
+        text: ''
       - lang: da
         text: 'Det ser ud til, at du har installeret **{0}**, men de scripts, som det kræver, mangles tilsyneladende. Sørg for, at du har installeret de scripts, der er vedhæftet **{1}** installationsarkivet, korrekt.'
       - lang: de
@@ -2592,14 +2866,26 @@ common:
         text: 'You seem to be using **{0}**, but it has been superseded. It is recommended that you use **{1}** instead.'
       - lang: bg
         text: 'Използвате **{0}**, но тя е заменена. Препоръчва се да използвате **{1}**.'
+      - lang: cs
+        text: ''
+      - lang: da
+        text: ''
       - lang: de
         text: 'Sie scheinen **{0}** zu verwenden, das jedoch überholt ist. Es wird empfohlen, dass Sie stattdessen **{1}** verwenden.'
       - lang: es
         text: 'Parece que estas utilizando **{0}**, pero ha sido sustituido. Se recomienda utilizar **{1}** en su lugar.'
       - lang: fi
         text: 'Vaikuttaa siltä, että **{0}** on käytössä, mutta se on korvattu uudemmalla. Sen sijaan on suositeltavaa käyttää **{1}**.'
+      - lang: fr
+        text: ''
       - lang: it
         text: 'Sembra che tu stia utilizzando **{0}**, ma è stato sostitutito. Si raccomanda di usare **{1}** in sostituzione.'
+      - lang: ja
+        text: ''
+      - lang: ko
+        text: ''
+      - lang: pl
+        text: ''
       - lang: pt_BR
         text: 'Parece que você está usando **{0}**, mas ele foi substituído. É recomendável que você use **{1}** em vez disso.'
       - lang: pt_PT

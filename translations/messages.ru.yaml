@@ -62,4 +62,3 @@ versionUpToDateX: Ваш {0} обновлен.
 versionXIncY: Установленная вами версия {0} несовместима с вашей версией {1}.
 versionXofYorGreaterRequired: Нужна версия **{0}** или выше **{1}**.
 wildEdits: Этот плагин содержит [дикие правки](https://tes5edit.github.io/docs/7-mod-cleaning-and-error-checking.html#WildEdits) и может потребовать дополнительной ручной очистки, чтобы не мешать работе других модов. {0}
-doNotCleanOBME: ''
