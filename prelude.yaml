@@ -494,7 +494,7 @@ common:
       - lang: en
         text: 'This plugin may be disabled after generating **{0}** with **{1}**.'
       - lang: bg
-        text: 'Тази приставка може да е деактивирана след създаването на **{0}** с **„{1}“**.'
+        text: 'Тази приставка може да е изключена след създаването на **{0}** с **„{1}“**.'
       - lang: de
         text: 'Dieses Plugin kann nach der Erzeugung von **{0}** mit **{1}** deaktiviert werden.'
       - lang: es
@@ -1230,7 +1230,7 @@ common:
       - lang: en
         text: 'You seem to be using **{0}**, but you have not enabled a compatibility patch for this mod. A compatibility patch is provided on this plugin''s mod page.'
       - lang: bg
-        text: 'Използвате **{0}**, но се изисква кръпка за съвместимост. Тя е налична от Интернет страницата на приставката.'
+        text: 'Използвате **{0}**, но се изисква кръпка за съвместимост. Тя е налична от интернет страницата на приставката.'
       - lang: da
         text: 'Det ser ud til, at du bruger **{0}**, men du har ikke aktiveret en kompatibilitetspatch for dette mod. Der findes en kompatibilitetspatch på dette plugin''s mod-side.'
       - lang: de
@@ -1441,7 +1441,7 @@ common:
       - lang: en
         text: 'A **Mod Configuration Menu** is required for this mod to be fully functional. An **MCM** can be added by installing {0}.'
       - lang: bg
-        text: 'Тази модификация изисква **меню за конфигуриране на модификациите** за някои от неговите функции. Може да добавите **МКМ** с инсталиране на {0}.'
+        text: 'Тази модификация изисква **меню за конфигуриране на модификациите** за някои от нейните функции. Може да добавите **МКМ** с инсталиране на {0}.'
       - lang: da
         text: 'En **Mod-konfigurationsmenu** er nødvendig for at dette mod kan fungere korrekt. En **MCM** kan opnås ved at installere {0}.'
       - lang: de
@@ -1938,7 +1938,7 @@ common:
       - lang: en
         text: 'It appears you do not have the latest version of {0}. Some mods may require functionality added in the latest version of {0} to work.'
       - lang: bg
-        text: 'Инсталирайте последната версия на {0}. Някои модификации може да изискват последната версия на {0} за да работят.'
+        text: 'Инсталирайте последната версия на {0}. Някои модификации може да изискват последната версия на {0}, за да работят.'
       - lang: da
         text: 'Det ser ud til, at du ikke har den nyeste version af {0}. Nogle mods kan kræve funktionalitet, der er tilføjet i den nyeste version af {0}, for at fungere.'
       - lang: de
@@ -2228,7 +2228,7 @@ common:
       - lang: en
         text: 'It is strongly recommended not to use mods that contain **deleted navmeshes** as they''re known to cause crashes. **Deleted navmeshes** must be corrected manually (a complex process that should be done by the mod author). More information on **deleted navmeshes** is provided [here](https://www.creationkit.com/index.php?title=Fixing_Navmesh_Deletion_Tutorial).'
       - lang: bg
-        text: 'Препоръчва се да избягвате модификации, които съдържат **изтрити навигационни мрежи**, защото те могат да причинят проблеми. **Изтритите навигационни мрежи** трябва да бъдат коригирани ръчно (това е сложен процес и не се препоръчва за начинаещи). Повече информация за **тях** може да намерите [тук](https://www.creationkit.com/index.php?title=Fixing_Navmesh_Deletion_Tutorial).'
+        text: 'Препоръчва се да избягвате модификации, които съдържат **изтрити навигационни мрежи**, защото те могат да причинят проблеми. **Изтритите навигационни мрежи** трябва да бъдат коригирани ръчно (това е сложен процес и не се препоръчва за начинаещи). Повече информация за тях може да намерите [тук](https://www.creationkit.com/index.php?title=Fixing_Navmesh_Deletion_Tutorial).'
       - lang: da
         text: 'Det er stærkt anbefalet, at du ikke bruger mods, der indeholder **deleted navmeshes**, da de er kendt for at forårsage nedbrud. **Deleted navmeshes** skal rettes manuelt (en kompleks proces, som bør udføres af mod forfatteren). Der findes flere oplysninger om **deleted navmeshes** [her](https://www.creationkit.com/index.php?title=Fixing_Navmesh_Deletion_Tutorial).'
       - lang: de
@@ -2300,7 +2300,7 @@ common:
       - lang: en
         text: '{0} does not support the usage of **{1}** plugins ingame, but your load order contains such plugins. In order to avoid irreversible damage to your game, it is recommended to not use **{1}** plugins.'
       - lang: bg
-        text: '{0} не поддържа използването на **{1}** приставки, но Вашият ред за зареждане съдържа такива приставки. Препоръчва се да не използвате **{1}** приставки, за да избегнете непоправими щети на вашата игра.'
+        text: '{0} не поддържа използването на **{1}** приставки, но вашият ред за зареждане съдържа такива приставки. Препоръчва се да не използвате **{1}** приставки, за да избегнете непоправими щети на вашата игра.'
       - lang: de
         text: '{0} unterstützt nicht die Verwendung von **{1}** Plugins im Spiel, aber Ihre Ladereihenfolge enthält solche Plugins. Um irreversible Schäden an Ihrem Spiel zu vermeiden, wird empfohlen, keine **{1}** Plugins zu verwenden.'
       - lang: es
@@ -2500,7 +2500,7 @@ common:
       - lang: en
         text: 'You have installed an {0} plugin but {0} was not found! See {0} download page: {1}.'
       - lang: bg
-        text: 'Инсталирали сте приставката {0}, но {0} липсва! Отворете Интернет страницата на {0}: {1}.'
+        text: 'Инсталирали сте приставка за {0}, но {0} липсва! Отворете интернет страницата на {0}: {1}.'
       - lang: da
         text: 'Du har installeret et {0} plugin, men {0} blev ikke fundet! Se {0} download-siden: {1}.'
       - lang: de
